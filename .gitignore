@@ -1,0 +1,5 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+/data/hotel_bookings.csv
+/data/hotel_bookings_processed.parquet
